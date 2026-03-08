@@ -1,0 +1,20 @@
+{
+  "name": "@fridge-cleaner/ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "tsx ingest.ts",
+    "embed": "tsx embed.ts"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.9.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.28.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
